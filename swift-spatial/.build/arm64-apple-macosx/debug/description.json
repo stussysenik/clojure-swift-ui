@@ -1,0 +1,365 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.SpatialApp-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/sources",
+      "importPath" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/AnimatedGridView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/Metal.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialFieldView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/TransformControlView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "SpatialApp",
+      "moduleOutputPath" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/Modules/SpatialApp.swiftmodule",
+      "objects" : [
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.swift.o",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.swift.o",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.swift.o",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.swift.o",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.swift.o",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.swift.o",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "SpatialApp_main",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "swift_spatial"
+      ],
+      "outputFileMapPath" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/Modules/SpatialApp.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/AnimatedGridView.swift",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/ContentView.swift",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/Metal.swift",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialApp.swift",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialFieldView.swift",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialViewModel.swift",
+        "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/TransformControlView.swift"
+      ],
+      "tempsPath" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "SpatialApp" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "SpatialApp",
+      "-package-name",
+      "swift_spatial",
+      "-c",
+      "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/AnimatedGridView.swift",
+      "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/ContentView.swift",
+      "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/Metal.swift",
+      "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialApp.swift",
+      "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialFieldView.swift",
+      "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialViewModel.swift",
+      "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/TransformControlView.swift",
+      "-I",
+      "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "SpatialApp_main",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "swift_spatial",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "SpatialApp" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/AnimatedGridView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/Metal.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialFieldView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/TransformControlView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/sources"
+    },
+    "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine-entitlement.plist"
+    },
+    "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine.product/Objects.LinkFileList"
+    },
+    "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

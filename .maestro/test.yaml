@@ -1,0 +1,12 @@
+appId: com.example.SpatialEngine
+platform: iOS
+device: iPhone 17 Pro
+---
+# Test Spatial Engine App
+- launchApp
+- waitForAnimation: 2000
+- assertVisible: "Spatial Engine"
+- assertVisible: "Clojure → Fortran → SwiftUI"
+- tap: "Connect"
+- waitForAnimation: 1000
+- takeScreenshot: connected

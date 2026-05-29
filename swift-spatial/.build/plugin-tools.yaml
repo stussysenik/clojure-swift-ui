@@ -1,0 +1,81 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "PackageStructure": ["<PackageStructure>"]
+  "SpatialApp-arm64-apple-macosx-debug.module": ["<SpatialApp-arm64-apple-macosx-debug.module>"]
+  "SpatialEngine-arm64-apple-macosx-debug.exe": ["<SpatialEngine-arm64-apple-macosx-debug.exe>"]
+  "main": ["<SpatialApp-arm64-apple-macosx-debug.module>","<SpatialEngine-arm64-apple-macosx-debug.exe>"]
+  "test": ["<SpatialApp-arm64-apple-macosx-debug.module>","<SpatialEngine-arm64-apple-macosx-debug.exe>"]
+default: "main"
+nodes:
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine":
+    is-mutated: true
+commands:
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/AnimatedGridView.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/ContentView.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/Metal.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialApp.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialFieldView.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialViewModel.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/TransformControlView.swift"]
+    outputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/sources"]
+    description: "Write auxiliary file /Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/sources"
+
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine-entitlement.plist"]
+    description: "Write auxiliary file /Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine-entitlement.plist"
+
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.swift.o"]
+    outputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine.product/Objects.LinkFileList"
+
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+
+  "<SpatialApp-arm64-apple-macosx-debug.module>":
+    tool: phony
+    inputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/Modules/SpatialApp.swiftmodule"]
+    outputs: ["<SpatialApp-arm64-apple-macosx-debug.module>"]
+
+  "<SpatialEngine-arm64-apple-macosx-debug.exe>":
+    tool: phony
+    inputs: ["<SpatialEngine-arm64-apple-macosx-debug.exe-CodeSigning>"]
+    outputs: ["<SpatialEngine-arm64-apple-macosx-debug.exe>"]
+
+  "C.SpatialApp-arm64-apple-macosx-debug.module":
+    tool: shell
+    inputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/AnimatedGridView.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/ContentView.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/Metal.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialApp.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialFieldView.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialViewModel.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/TransformControlView.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/sources"]
+    outputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/Modules/SpatialApp.swiftmodule"]
+    description: "Compiling Swift Module 'SpatialApp' (7 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","SpatialApp","-emit-dependencies","-emit-module","-emit-module-path","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/Modules/SpatialApp.swiftmodule","-output-file-map","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/output-file-map.json","-incremental","-c","@/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/sources","-I","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx14.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j10","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","SpatialApp_main","-swift-version","5","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","swift_spatial"]
+
+  "C.SpatialEngine-arm64-apple-macosx-debug.exe":
+    tool: shell
+    inputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.swift.o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine.product/Objects.LinkFileList"]
+    outputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/SpatialEngine"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug","-o","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine","-module-name","SpatialEngine","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_SpatialApp_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx14.0","-Xlinker","-add_ast_path","-Xlinker","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/Modules/SpatialApp.swiftmodule","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "C.SpatialEngine-arm64-apple-macosx-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine-entitlement.plist"]
+    outputs: ["<SpatialEngine-arm64-apple-macosx-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/SpatialEngine"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine-entitlement.plist","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialEngine"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Package.swift","/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

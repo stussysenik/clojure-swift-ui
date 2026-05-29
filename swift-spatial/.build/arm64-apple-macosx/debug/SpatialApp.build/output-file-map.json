@@ -1,0 +1,54 @@
+{
+  "": {
+    "swift-dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/primary.swiftdeps"
+  },
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/AnimatedGridView.swift": {
+    "dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.d",
+    "object": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/AnimatedGridView.dia"
+  },
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/ContentView.swift": {
+    "dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.d",
+    "object": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/ContentView.dia"
+  },
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/Metal.swift": {
+    "dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.d",
+    "object": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/Metal.dia"
+  },
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialApp.swift": {
+    "dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.d",
+    "object": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialApp.dia"
+  },
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialFieldView.swift": {
+    "dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.d",
+    "object": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialFieldView.dia"
+  },
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/SpatialViewModel.swift": {
+    "dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.d",
+    "object": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/SpatialViewModel.dia"
+  },
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/TransformControlView.swift": {
+    "dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.d",
+    "object": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/SpatialApp.build/TransformControlView.dia"
+  }
+}

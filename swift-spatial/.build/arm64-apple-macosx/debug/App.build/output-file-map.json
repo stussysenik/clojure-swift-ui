@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/App.build/primary.swiftdeps"
+  },
+  "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/Sources/App/SpatialApp.swift": {
+    "dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/App.build/SpatialApp.d",
+    "object": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/App.build/SpatialApp.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/App.build/SpatialApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/App.build/SpatialApp.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/clojure-swift-ui/swift-spatial/.build/arm64-apple-macosx/debug/App.build/SpatialApp.dia"
+  }
+}
