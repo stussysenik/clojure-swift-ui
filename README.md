@@ -1,81 +1,32 @@
-# Clojure-Fortran-SwiftUI Spatial Computing Platform
+# Clojure–Fortran–SwiftUI Spatial Platform
 
-A hybrid language platform connecting:
-- **Clojure** (JVM) — Backend API and orchestration
-- **Fortran** — High-performance numerical computing
-- **SwiftUI + Metal** — Spatial animated UI on Apple platforms
+Fortran matrices travel through a Clojure HTTP API into a Metal-backed SwiftUI view.
 
-## Architecture
+**Reviewed 2026-11-27** · 2026-05-29 → 2026-05-29 · 1 commit
 
-```
-┌─────────────┐      ┌──────────────┐      ┌─────────────────┐
-│  Clojure    │ ──── │   Fortran    │ ──── │   SwiftUI       │
-│  (Backend)  │ JNA  │  (.dylib)    │      │  + Metal        │
-└─────────────┘      └──────────────┘      └─────────────────┘
-```
+- **What it is** — A three-language stack: Clojure server, Fortran shared library, SwiftUI/Metal client.
+- **Focus** — Keep the numeric kernel in one place while several frontends consume the same transforms.
+- **Learning outcome** — Call native Fortran from the JVM via JNA and render the result on Apple GPUs.
+- **Innovation** — The JVM reaches the `.dylib` through a hand-written JNA binding, so matrix math is never reimplemented in Clojure or Swift.
+- **Build** — one-day build, 1 commit
 
-## Quick Start
+## Screenshots / evidence
 
-### 1. Compile Fortran Library
+No captured visual surface — no simulator or browser capture exists in this repo.
+
+## Run
+
 ```bash
 cd src/fortran
 gfortran -shared -fPIC -o libspatial.dylib spatial.f90
-```
-
-### 2. Run Clojure Backend
-```bash
 lein deps
 lein ring server
-# Or: java -cp "src/clj:src/java:$(lein classpath)" spatial.core
-```
-
-The backend runs on `http://localhost:3000`
-
-### 3. Run SwiftUI App
-```bash
+java -cp "src/clj:src/java:$(lein classpath)" spatial.core
 cd swift-spatial
 swift run
 ```
 
-## API Endpoints
+## Details
 
-| Endpoint | Description |
-|----------|-------------|
-| `GET /api/identity` | Identity matrix |
-| `GET /api/translate/:x/:y/:z` | Translation matrix |
-| `GET /api/rotate-z/:angle` | Z-axis rotation |
-| `GET /api/scale/:x/:y/:z` | Scale matrix |
-| `GET /api/transform?tx=&ty=&tz=&rx=&ry=&rz=&sx=&sy=&sz=` | Combined transform |
-| `GET /api/field?nx=&ny=&cx=&cy=&sigma=` | Scalar field data |
-| `GET /api/grid/animated?nx=&ny=&t=&amp=&freq=` | Animated grid vertices |
-
-## Project Structure
-
-```
-clojure-swift-ui/
-├── SPEC.md                    # Design spec
-├── project.clj                # Clojure project
-├── src/
-│   ├── fortran/
-│   │   └── spatial.f90        # Fortran compute library
-│   ├── clj/
-│   │   └── spatial/
-│   │       └── core.clj       # Clojure API server
-│   └── java/
-│       └── spatial/
-│           └── SpatialNative.java  # JNA bindings
-└── swift-spatial/
-    └── Sources/
-        ├── App/               # SwiftUI app entry
-        ├── Views/             # UI views
-        ├── Models/            # ViewModels
-        ├── Metal/             # GPU shaders
-        └── Networking/        # API client
-```
-
-## Features
-
-- **Spatial Transforms**: Matrix operations computed in Fortran
-- **Scalar Fields**: Gaussian field generation
-- **Animated Grids**: Real-time wave animations via Metal
-- **Live API**: Clojure REPL-driven development
+- The backend listens on `http://localhost:3000`.
+- Endpoints include `/api/identity`, `/api/translate/:x/:y/:z`, `/api/rotate-z/:angle`, and `/api/grid/animated?...`.
